@@ -1,0 +1,5 @@
+{
+  "name": "Spring Boot Resilience Explorer",
+  "description": "A Spring Boot 3.4 project demonstrating modern resilience patterns with RestClient, Java 21, and Resilience4j.",
+  "requestFramePermissions": []
+}
